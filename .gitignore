@@ -1,0 +1,5 @@
+# Ignorar archivos generados por el script
+bundle.js
+bundle_temp.js
+.htbmachines.log
+output.txt
